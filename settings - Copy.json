@@ -1,0 +1,13 @@
+{
+    "apikey": "",
+    "password": "X",
+    "URL": "https://.freshservice.com/api/v2/",
+    "threads": true,
+    "secondaryFS":{
+        "apikey": "",
+        "password": "X",
+        "URL": "https://.freshservice.com/api/v2/"
+    }
+}
+
+
